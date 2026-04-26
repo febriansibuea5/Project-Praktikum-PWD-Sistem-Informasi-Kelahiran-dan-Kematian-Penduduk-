@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Informasi Kelahiran dan Kematian Penduduk</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h1 {
+            text-align: center;
+        }
+        form, table {
+            margin: 20px auto;
+            width: 80%;
+            max-width: 600px;
+        }
+        label, input, button {
+            display: block;
+            margin-bottom: 10px;
+            width: 100%;
+            padding: 10px;
+        }
+        button {
+            cursor: pointer;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            text-align: center;
+        }
+        button:hover {
+            background-color: #45a049;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        table, th, td {
+            border: 1px solid black;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Sistem Informasi Kelahiran dan Kematian Penduduk</h1>
+
+<!-- Form untuk memasukkan data kelahiran -->
+<h2>Tambah Data Kelahiran</h2>
+<form id="kelahiran-form">
+    <label for="nama-lahir">Nama:</label>
+    <input type="text" id="nama-lahir" required>
+    
+    <label for="tanggal-lahir">Tanggal Lahir (YYYY-MM-DD):</label>
+    <input type="date" id="tanggal-lahir" required>
+    
+    <label for="alamat-lahir">Alamat:</label>
+    <input type="text" id="alamat-lahir" required>
+    
+    <button type="submit">Tambah Data Kelahiran</button>
+</form>
+
+<!-- Form untuk memasukkan data kematian -->
+<h2>Tambah Data Kematian</h2>
+<form id="kematian-form">
+    <label for="nama-meninggal">Nama:</label>
+    <input type="text" id="nama-meninggal" required>
+    
+    <label for="tanggal-meninggal">Tanggal Meninggal (YYYY-MM-DD):</label>
+    <input type="date" id="tanggal-meninggal" required>
+    
+    <label for="alamat-meninggal">Alamat:</label>
+    <input type="text" id="alamat-meninggal" required>
+    
+    <button type="submit">Tambah Data Kematian</button>
+</form>
+
+<!-- Tabel untuk menampilkan data kelahiran -->
+<h2>Data Kelahiran</h2>
+<table id="kelahiran-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Tanggal Lahir</th>
+            <th>Alamat</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Data kelahiran akan ditampilkan di sini -->
+    </tbody>
+</table>
+
+<!-- Tabel untuk menampilkan data kematian -->
+<h2>Data Kematian</h2>
+<table id="kematian-table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Tanggal Meninggal</th>
+            <th>Alamat</th>
+        </tr>
+    </thead>
+    <tbody>
+        <!-- Data kematian akan ditampilkan di sini -->
+    </tbody>
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
